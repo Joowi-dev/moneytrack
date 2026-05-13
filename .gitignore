@@ -1,0 +1,12 @@
+# Frontend
+moneytrack-frontend/node_modules/
+moneytrack-frontend/dist/
+moneytrack-frontend/.env.local
+
+# Backend
+moneytrack-backend/target/
+moneytrack-backend/*.jar
+
+# Sistema
+.DS_Store
+Thumbs.db
